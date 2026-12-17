@@ -7415,6 +7415,36 @@
                 "Ice Hockey": "",
                 "Table Tennis": ""
             }
+        },
+        "Mid 4PM": {
+            "KT": {
+                "Football": 940,
+                "Basketball": 261,
+                "Tennis": 111,
+                "Ice Hockey": 257,
+                "Table Tennis": 76
+            },
+            "Sultan": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            },
+            "SS-BR": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            },
+            "SS-BC": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            }
         }
     }
 }
