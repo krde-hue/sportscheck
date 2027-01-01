@@ -8736,5 +8736,37 @@
                 "Table Tennis": ""
             }
         }
+    },
+    "02/01/2027": {
+        "Early 10AM": {
+            "KT": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            },
+            "Sultan": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            },
+            "SS-BR": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            },
+            "SS-BC": {
+                "Football": "",
+                "Basketball": "",
+                "Tennis": "",
+                "Ice Hockey": "",
+                "Table Tennis": ""
+            }
+        }
     }
 }
